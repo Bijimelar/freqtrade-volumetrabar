@@ -1,0 +1,24 @@
+﻿# Freqtrade - DO NOT UPLOAD
+config.json
+*.sqlite*
+*.log
+
+# Personal Notes
+volume-ngulik.txt
+notes.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
